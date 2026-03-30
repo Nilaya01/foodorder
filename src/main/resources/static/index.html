@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Ordering App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN / REGISTER -->
+<div id="authPage" class="container">
+    <h2 id="title">Login</h2>
+
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+
+    <button onclick="submitForm()">Submit</button>
+
+    <p id="toggleText" onclick="toggleForm()">Don't have account? Register</p>
+</div>
+
+<!-- FOOD PAGE -->
+<div id="foodPage" style="display:none;">
+    <h1>🍔 Food Menu</h1>
+    <div id="foodList"></div>
+    <button onclick="showCart()">Go to Cart 🛒</button>
+</div>
+
+<!-- CART PAGE -->
+<div id="cartPage" style="display:none;">
+    <h1>🛒 Cart</h1>
+    <div id="cartItems"></div>
+    <h3 id="total"></h3>
+    <button onclick="placeOrder()">Place Order</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
